@@ -1,0 +1,26 @@
+{
+  "messages": [
+    {
+      "id": "2026-12-messagerie",
+      "date": "2026-12-24",
+      "type": "nouveaute",
+      "version": "",
+      "titre": {
+        "fr": "Profils et messages sont là !",
+        "en": "Profiles and messages are here!",
+        "de": "Profile und Nachrichten sind da!",
+        "es": "¡Llegan los perfiles y los mensajes!",
+        "it": "Arrivano profili e messaggi!",
+        "pt": "Perfis e mensagens chegaram!"
+      },
+      "texte": {
+        "fr": "Touche un joueur du classement pour voir son profil : son Grade, ses étoiles, ses Boss battus et ses collections.\n\nL'enveloppe de la Map te donne maintenant toutes les nouvelles du jeu.\n\nBonne partie !",
+        "en": "Tap a player in the ranking to see their profile: Rank, stars, Bosses beaten and collections.\n\nThe envelope on the Map now brings you all the game news.\n\nHave fun!",
+        "de": "Tippe in der Rangliste auf einen Spieler, um sein Profil zu sehen: Rang, Sterne, besiegte Bosse und Sammlungen.\n\nDer Umschlag auf der Map bringt dir ab jetzt alle Neuigkeiten.\n\nViel Spaß!",
+        "es": "Toca a un jugador del ranking para ver su perfil: rango, estrellas, jefes vencidos y colecciones.\n\nEl sobre del Mapa te trae ahora todas las novedades del juego.\n\n¡A jugar!",
+        "it": "Tocca un giocatore in classifica per vedere il suo profilo: grado, stelle, Boss battuti e collezioni.\n\nLa busta sulla Mappa ora ti porta tutte le novità del gioco.\n\nBuon divertimento!",
+        "pt": "Toque em um jogador do ranking para ver o perfil: grau, estrelas, chefes vencidos e coleções.\n\nO envelope no Mapa agora traz todas as novidades do jogo.\n\nBom jogo!"
+      }
+    }
+  ]
+}
