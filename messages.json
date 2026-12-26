@@ -1,6 +1,28 @@
 {
   "messages": [
     {
+      "id": "2026-12-maj-107",
+      "date": "2026-12-26",
+      "type": "maj",
+      "version": "1.0.7",
+      "titre": {
+        "fr": "La version 1.0.7 est là !",
+        "en": "Version 1.0.7 is here!",
+        "de": "Version 1.0.7 ist da!",
+        "es": "¡Ya está aquí la versión 1.0.7!",
+        "it": "È arrivata la versione 1.0.7!",
+        "pt": "A versão 1.0.7 chegou!"
+      },
+      "texte": {
+        "fr": "Le jeu est plus léger : il prend moins de place et utilise moins de mémoire.\n\nLa difficulté monte plus régulièrement, et des piques rouges montrent celle de chaque Map. Tu as aussi plus de vidéos facultatives par jour pour sauver un niveau.\n\nUne idée ou un problème ? Écris-nous dans Aide & Support.",
+        "en": "The game is lighter: it takes up less space and uses less memory.\n\nThe difficulty now rises more smoothly, and red spades show how hard each Map is. You also get more optional videos per day to save a level.\n\nAn idea or a problem? Write to us in Help & Support.",
+        "de": "Das Spiel ist leichter: Es braucht weniger Platz und weniger Speicher.\n\nDie Schwierigkeit steigt jetzt gleichmäßiger, und rote Piks zeigen, wie schwer jede Map ist. Außerdem gibt es pro Tag mehr freiwillige Videos, um ein Level zu retten.\n\nEine Idee oder ein Problem? Schreib uns unter Hilfe & Support.",
+        "es": "El juego es más ligero: ocupa menos espacio y usa menos memoria.\n\nLa dificultad sube ahora de forma más regular, y unas picas rojas muestran la de cada Mapa. También tienes más vídeos opcionales al día para salvar un nivel.\n\n¿Una idea o un problema? Escríbenos en Ayuda y soporte.",
+        "it": "Il gioco è più leggero: occupa meno spazio e usa meno memoria.\n\nLa difficoltà ora sale in modo più regolare, e delle picche rosse mostrano quella di ogni Mappa. Hai anche più video facoltativi al giorno per salvare un livello.\n\nUn'idea o un problema? Scrivici in Aiuto e supporto.",
+        "pt": "O jogo está mais leve: ocupa menos espaço e usa menos memória.\n\nA dificuldade agora sobe de forma mais regular, e espadas vermelhas mostram a de cada Mapa. Você também tem mais vídeos opcionais por dia para salvar uma fase.\n\nUma ideia ou um problema? Escreva para nós em Ajuda e suporte."
+      }
+    },
+    {
       "id": "2026-12-messagerie",
       "date": "2026-12-24",
       "type": "nouveaute",
